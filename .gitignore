@@ -1,7 +1,7 @@
-bootstrap
-img
-META-INF
-WEB-INF/**/*.class
-WEB-INF/classes/parcelCollection/connection/ConnectionManager.class.copy
-WEB-INF/lib
-WEB-INF/web.xml
+backend/bootstrap
+backend/img
+backend/META-INF
+backend/WEB-INF/**/*.class
+backend/WEB-INF/classes/parcelCollection/connection/ConnectionManager.class.copy
+backend/WEB-INF/lib
+backend/WEB-INF/web.xml
