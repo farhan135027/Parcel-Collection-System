@@ -1,0 +1,7 @@
+bootstrap
+img
+META-INF
+WEB-INF/**/*.class
+WEB-INF/classes/parcelCollection/connection/ConnectionManager.class.copy
+WEB-INF/lib
+WEB-INF/web.xml
